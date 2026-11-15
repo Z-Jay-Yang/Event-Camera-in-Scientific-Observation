@@ -4,15 +4,15 @@
 
 ## 🙌 Abstract
 
-Scientific observation often requires resolving rapid dynamics, monitoring intermittent activity, measuring across uneven illumination, and responding to changes in an experiment. Event cameras asynchronously record local brightness changes and offer a complementary approach to frame-based acquisition. This survey examines four sensing capabilities that support scientific observation, including high temporal resolution, sparse and efficient sensing, high dynamic range, and low-latency reactive sensing. Across fluid dynamics, microscopy, structural dynamics, optical metrology, astronomy, and biological observation, we examine how optical design, event processing, and physical models turn brightness changes into measurements or experimental actions. The benefits depend on the measurement chain. Photon availability, sensor response, calibration, and inference determine which quantities can be recovered, while computation, communication, and actuation determine how efficiently and quickly they can be used. The survey discusses these trade-offs and identifies priorities for quantitative validation, reproducible comparisons, and adaptive scientific instruments.
+Scientific observation demands precise measurements of rapid dynamics, intermittent signals, and phenomena under challenging illumination, often with timely experimental responses. Event cameras address these needs by asynchronously recording local brightness changes. This survey examines their use across scientific disciplines through four complementary perspectives. It covers high-speed dynamic observation, sparse and efficient sensing, HDR and illumination-robust sensing, and low-latency and reactive sensing. We introduce sensing principles and data representations, then synthesize representative methods, experimental evidence, and operating limitations within each perspective. We examine how optical encoding, calibration, and inference translate events into reliable physical and biological measurements. We also review public datasets, evaluation metrics, and subsequent reuse, and identify opportunities in reproducible evaluation, sampling bias assessment, long-term calibration, and adaptive instrumentation.
 
 ## 📖 Paper
 
-The tables follow Sections III–VI of the survey. Each paper appears under the sensing capability it most directly illustrates. The **Field** column identifies the scientific domain or measurement discipline. **Time** uses the year of the cited edition and includes the month when available.
+The tables follow Sections III–VI of the survey. Each paper appears under the sensing capability it most directly illustrates. The **Field** column identifies the scientific domain or measurement discipline. **Time** gives the publication or conference date and includes the month when available.
 
 - [High-Speed Dynamic Observation](#high-speed-dynamic-observation)
 - [Sparse and Efficient Sensing](#sparse-and-efficient-sensing)
-- [High-Dynamic-Range and Illumination-Robust Sensing](#high-dynamic-range-and-illumination-robust-sensing)
+- [HDR and Illumination-Robust Sensing](#hdr-and-illumination-robust-sensing)
 - [Low-Latency and Reactive Sensing](#low-latency-and-reactive-sensing)
 
 ### High-Speed Dynamic Observation
@@ -88,10 +88,10 @@ The tables follow Sections III–VI of the survey. Each paper appears under the 
 | :---: | --- | --- | --- | :---: |
 | 2026.04 | **Dual-channel event microscopy for ultrafast biological imaging** | Proceedings of the National Academy of Sciences | Microscopy and Bioimaging | [link](https://doi.org/10.1073/pnas.2531386123) |
 | 2026.02 | **Events meet phase-shifting digital holography: practical acquisition, theory, and algorithms** | Optics Express | Holographic Imaging | [link](https://doi.org/10.1364/oe.584341) |
+| 2026.01 | **4D event imaging with a single neuromorphic camera** | Advanced Photonics Nexus | Computational Imaging | [link](https://doi.org/10.1117/1.apn.5.1.016001) |
 | 2026.01 | **Calibration method for event-based structured light systems using frequency information** | Measurement | Optical Metrology | [link](https://doi.org/10.1016/j.measurement.2025.118507) |
 | 2026 | **Event-Based Underwater Structured Light System for High-Speed 3-D Reconstruction** | IEEE/ASME Transactions on Mechatronics | Optical Metrology | [link](https://doi.org/10.1109/tmech.2026.3697740) |
 | 2025.12 | **Event-guided microfluidic hologram deblurring via spatial-frequency learning** | Optics Express | Holographic Imaging | [link](https://doi.org/10.1364/OE.581633) |
-| 2025.11 | **4D event imaging with a single neuromorphic camera** | Advanced Photonics Nexus | Computational Imaging | [link](https://doi.org/10.1117/1.apn.5.1.016001) |
 | 2025.10 | **Boosting event-based structured light via cyclic spatial coding** | Optics Letters | Optical Metrology | [link](https://doi.org/10.1364/ol.575121) |
 | 2025.06 | **Event Fields: Capturing Light Fields at High Speed, Resolution, and Dynamic Range** | CVPR | Computational Imaging | [link](https://openaccess.thecvf.com/content/CVPR2025/html/Qu_Event_Fields_Capturing_Light_Fields_at_High_Speed_Resolution_and_CVPR_2025_paper.html) |
 | 2025.03 | **Event-driven neuromorphic holography for dynamic particle imaging** | Optics Letters | Holographic Imaging | [link](https://doi.org/10.1364/OL.548088) |
@@ -158,7 +158,7 @@ The tables follow Sections III–VI of the survey. Each paper appears under the 
 | 2019.03 | **A Spiking Neural Network Model of Depth from Defocus for Event-based Neuromorphic Vision** | Scientific Reports | Computational Imaging | [link](https://doi.org/10.1038/s41598-019-40064-0) |
 | 2014.01 | **Adaptive pulsed laser line extraction for terrain reconstruction using a dynamic vision sensor** | Frontiers in Neuroscience | Optical Metrology | [link](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2013.00275/full) |
 
-### High-Dynamic-Range and Illumination-Robust Sensing
+### HDR and Illumination-Robust Sensing
 
 #### Wide-Dynamic-Range Metrology
 
